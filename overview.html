@@ -1,0 +1,318 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ShelfLife — document retention and lifecycle management.">
+    <title>Overview | ShelfLife</title>
+    <link rel="stylesheet" href="static/dashboard/css/brand.css?v=page-navigation">
+    <link rel="stylesheet" href="static/dashboard/css/overview.css?v=shared-header">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="shelflife-logo shelflife-logo--inverse" href="index.html" aria-label="ShelfLife home">
+    <svg class="logo-mark" viewBox="0 0 144 144" aria-hidden="true" focusable="false">
+        <path d="M52 12 A62 62 0 1 1 18 45" fill="none" stroke="var(--amber)" stroke-width="10"/>
+        <path d="M25 25 4 43 29 52Z" fill="var(--amber)"/>
+        <g fill="var(--logo-ink)">
+            <rect x="46" y="46" width="15" height="46" rx="4"/>
+            <rect x="66" y="36" width="15" height="56" rx="4"/>
+            <rect x="39" y="96" width="69" height="9" rx="4.5"/>
+        </g>
+        <rect x="85" y="53" width="15" height="39" rx="4" fill="var(--slate)"/>
+    </svg>
+    <span>
+        <span class="logo-name">Shelf<span class="logo-accent">Life</span></span>
+        <span class="logo-tagline">Records lifecycle</span>
+    </span>
+</a>
+
+            
+            
+            <nav class="primary-nav" aria-label="Main navigation">
+                <a href="index.html">About</a>
+                <a href="overview.html" aria-current="page">Overview</a>
+                <a href="documents.html">Documents</a>
+                <a href="review.html">Review</a>
+                <a href="overview.html#activity">Activity</a>
+                
+            </nav>
+            
+        </div>
+    </header>
+    <main id="main" class="page-shell">
+        
+<header class="overview-heading">
+    <div>
+        <p class="overview-kicker"><span></span><time datetime="2026-12-08">Tuesday, 8 December 2026</time></p>
+        <h1>Records overview</h1>
+        <p class="overview-description">Explore a sample review queue, retention dates, and document activity.</p>
+    </div>
+    <div class="overview-tools">
+        <div class="overview-mode">
+            
+                <span class="mode-label mode-sample">Sample data</span>
+                
+            
+        </div>
+        
+            <a class="button button-amber overview-upload" href="upload.html"><span aria-hidden="true">+</span> Upload document</a>
+        
+    </div>
+</header>
+
+<section class="metric-grid" aria-label="Document summary">
+    <a class="metric-card metric-primary" href="review.html">
+        <span class="metric-label">Due for review</span>
+        <strong class="metric-value">2</strong>
+        <span class="metric-detail">Open review queue</span>
+    </a>
+    <div class="metric-card">
+        <span class="metric-label">Next 30 days</span>
+        <strong class="metric-value">1</strong>
+        <span class="metric-detail">Upcoming reviews</span>
+    </div>
+    <div class="metric-card">
+        <span class="metric-label">No review date</span>
+        <strong class="metric-value">1</strong>
+        <span class="metric-detail">Awaiting classification</span>
+    </div>
+    <a class="metric-card" href="documents.html">
+        <span class="metric-label">Active documents</span>
+        <strong class="metric-value">6</strong>
+        <span class="metric-detail">Open Documents</span>
+    </a>
+</section>
+
+
+<section class="overview-panel recent-documents-panel" aria-labelledby="recent-documents-heading">
+    <header class="overview-panel-header">
+        <div>
+            <h2 id="recent-documents-heading">Recent documents</h2>
+            <p>Latest uploads to your library.</p>
+        </div>
+        <a class="button button-outline" href="documents.html">View all documents</a>
+    </header>
+    
+        <ul class="queue-list">
+            
+                <li class="queue-row recent-document-row">
+                    <span class="queue-file-icon" aria-hidden="true"></span>
+                    <div class="queue-file">
+                        <strong>Project handout.pdf</strong>
+                        <span>Uploaded <time datetime="2026-12-08T01:19:32.730452-05:00">8 Dec 2026</time></span>
+                    </div>
+                    <div class="recent-document-status">
+                        
+                            <span class="status-label">Needs classification</span>
+                        
+                    </div>
+                    <a class="button button-outline recent-document-action" href="classification-1.html" aria-label="Classify Project handout.pdf">Classify</a>
+                </li>
+            
+                <li class="queue-row recent-document-row">
+                    <span class="queue-file-icon" aria-hidden="true"></span>
+                    <div class="queue-file">
+                        <strong>Studio assignment.pdf</strong>
+                        <span>Uploaded <time datetime="2026-12-07T01:19:32.730452-05:00">7 Dec 2026</time></span>
+                    </div>
+                    <div class="recent-document-status">
+                        
+                            <span>Coursework</span>
+                            <span>Review <time datetime="2026-12-04">4 Dec 2026</time></span>
+                        
+                    </div>
+                    <a class="button button-outline recent-document-action" href="classification-2.html" aria-label="Review Studio assignment.pdf">Review</a>
+                </li>
+            
+                <li class="queue-row recent-document-row">
+                    <span class="queue-file-icon" aria-hidden="true"></span>
+                    <div class="queue-file">
+                        <strong>Co-op Placement Agreement.pdf</strong>
+                        <span>Uploaded <time datetime="2026-12-06T01:19:32.730452-05:00">6 Dec 2026</time></span>
+                    </div>
+                    <div class="recent-document-status">
+                        
+                            <span>Employment</span>
+                            <span>Review <time datetime="2026-12-08">8 Dec 2026</time></span>
+                        
+                    </div>
+                    <a class="button button-outline recent-document-action" href="classification-3.html" aria-label="Review Co-op Placement Agreement.pdf">Review</a>
+                </li>
+            
+                <li class="queue-row recent-document-row">
+                    <span class="queue-file-icon" aria-hidden="true"></span>
+                    <div class="queue-file">
+                        <strong>Workshop notes.pdf</strong>
+                        <span>Uploaded <time datetime="2026-12-05T01:19:32.730452-05:00">5 Dec 2026</time></span>
+                    </div>
+                    <div class="recent-document-status">
+                        
+                            <span>Coursework</span>
+                            <span>Review <time datetime="2026-12-24">24 Dec 2026</time></span>
+                        
+                    </div>
+                    <a class="button button-outline recent-document-action" href="classification-4.html" aria-label="Review Workshop notes.pdf">Review</a>
+                </li>
+            
+                <li class="queue-row recent-document-row">
+                    <span class="queue-file-icon" aria-hidden="true"></span>
+                    <div class="queue-file">
+                        <strong>Course outline.pdf</strong>
+                        <span>Uploaded <time datetime="2026-12-04T01:19:32.730452-05:00">4 Dec 2026</time></span>
+                    </div>
+                    <div class="recent-document-status">
+                        
+                            <span>Coursework</span>
+                            <span>Review <time datetime="2027-01-29">29 Jan 2027</time></span>
+                        
+                    </div>
+                    <a class="button button-outline recent-document-action" href="classification-5.html" aria-label="Review Course outline.pdf">Review</a>
+                </li>
+            
+        </ul>
+    
+</section>
+
+
+<div class="overview-grid">
+    <section id="review-queue" class="overview-panel" aria-labelledby="review-heading">
+        <header class="overview-panel-header">
+            <div>
+                <h2 id="review-heading">Review queue</h2>
+                <p>Oldest review dates first.</p>
+            </div>
+            <a class="button button-outline" href="review.html">View queue</a>
+        </header>
+        
+            <ul class="queue-list">
+                
+                    <li class="queue-row">
+                        <span class="queue-file-icon" aria-hidden="true"></span>
+                        <div class="queue-file">
+                            <strong>Studio assignment.pdf</strong>
+                            <span>Coursework</span>
+                        </div>
+                        <div class="queue-date">
+                            <time datetime="2026-12-04">4 Dec 2026</time>
+                            <span class="status-label status-overdue">Overdue</span>
+                        </div>
+                        
+                            <a class="button button-outline queue-action" href="classification-2.html" aria-label="Review Studio assignment.pdf">Review</a>
+                        
+                    </li>
+                
+                    <li class="queue-row">
+                        <span class="queue-file-icon" aria-hidden="true"></span>
+                        <div class="queue-file">
+                            <strong>Co-op Placement Agreement.pdf</strong>
+                            <span>Employment</span>
+                        </div>
+                        <div class="queue-date">
+                            <time datetime="2026-12-08">8 Dec 2026</time>
+                            <span class="status-label">Due today</span>
+                        </div>
+                        
+                            <a class="button button-outline queue-action" href="classification-3.html" aria-label="Review Co-op Placement Agreement.pdf">Review</a>
+                        
+                    </li>
+                
+            </ul>
+        
+    </section>
+
+    <section id="retention-outlook" class="overview-panel outlook-panel" aria-labelledby="outlook-heading">
+        <header class="overview-panel-header">
+            <div>
+                <h2 id="outlook-heading">Retention outlook</h2>
+                <p>Documents grouped by review date.</p>
+            </div>
+        </header>
+        <ul class="outlook-list">
+            
+                <li>
+                    <div class="outlook-label"><span>Due or overdue</span><strong>2</strong></div>
+                    <div class="outlook-track" aria-hidden="true">
+                        <span class="outlook-bar outlook-bar--due" style="width: 100.0%"></span>
+                    </div>
+                </li>
+            
+                <li>
+                    <div class="outlook-label"><span>Next 30 days</span><strong>1</strong></div>
+                    <div class="outlook-track" aria-hidden="true">
+                        <span class="outlook-bar outlook-bar--soon" style="width: 50.0%"></span>
+                    </div>
+                </li>
+            
+                <li>
+                    <div class="outlook-label"><span>31–90 days</span><strong>1</strong></div>
+                    <div class="outlook-track" aria-hidden="true">
+                        <span class="outlook-bar outlook-bar--later" style="width: 50.0%"></span>
+                    </div>
+                </li>
+            
+                <li>
+                    <div class="outlook-label"><span>After 90 days</span><strong>1</strong></div>
+                    <div class="outlook-track" aria-hidden="true">
+                        <span class="outlook-bar outlook-bar--later" style="width: 50.0%"></span>
+                    </div>
+                </li>
+            
+        </ul>
+        
+            <p class="outlook-note">1 document still needs a review date.</p>
+        
+    </section>
+</div>
+
+<section id="activity" class="overview-panel activity-panel" aria-labelledby="activity-heading">
+    <header class="overview-panel-header">
+        <div>
+            <h2 id="activity-heading">Recent activity</h2>
+            <p>The latest uploads, classification saves, and deletions.</p>
+        </div>
+    </header>
+    
+        <ul class="activity-list">
+            
+                <li class="activity-row">
+                    <div class="activity-file"><span class="activity-dot activity-dot--uploaded" aria-hidden="true"></span><strong>Project handout.pdf</strong></div>
+                    <span class="activity-action">Uploaded</span>
+                    <time datetime="2026-12-08T01:19:32.730452-05:00">8 Dec, 1:19 a.m.</time>
+                </li>
+            
+                <li class="activity-row">
+                    <div class="activity-file"><span class="activity-dot activity-dot--uploaded" aria-hidden="true"></span><strong>Studio assignment.pdf</strong></div>
+                    <span class="activity-action">Uploaded</span>
+                    <time datetime="2026-12-07T01:19:32.730452-05:00">7 Dec, 1:19 a.m.</time>
+                </li>
+            
+                <li class="activity-row">
+                    <div class="activity-file"><span class="activity-dot activity-dot--uploaded" aria-hidden="true"></span><strong>Co-op Placement Agreement.pdf</strong></div>
+                    <span class="activity-action">Uploaded</span>
+                    <time datetime="2026-12-06T01:19:32.730452-05:00">6 Dec, 1:19 a.m.</time>
+                </li>
+            
+                <li class="activity-row">
+                    <div class="activity-file"><span class="activity-dot activity-dot--uploaded" aria-hidden="true"></span><strong>Workshop notes.pdf</strong></div>
+                    <span class="activity-action">Uploaded</span>
+                    <time datetime="2026-12-05T01:19:32.730452-05:00">5 Dec, 1:19 a.m.</time>
+                </li>
+            
+                <li class="activity-row">
+                    <div class="activity-file"><span class="activity-dot activity-dot--uploaded" aria-hidden="true"></span><strong>Course outline.pdf</strong></div>
+                    <span class="activity-action">Uploaded</span>
+                    <time datetime="2026-12-04T01:19:32.730452-05:00">4 Dec, 1:19 a.m.</time>
+                </li>
+            
+        </ul>
+    
+</section>
+
+    </main>
+    
+</body>
+</html>

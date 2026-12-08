@@ -1,0 +1,104 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ShelfLife — document retention and lifecycle management.">
+    <title>Review classification | ShelfLife</title>
+    <link rel="stylesheet" href="static/dashboard/css/brand.css?v=page-navigation">
+    
+    <link rel="stylesheet" href="static/documents/upload.css?v=shared-header">
+    <link rel="stylesheet" href="static/documents/document-actions.css?v=page-actions">
+
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--workspace">
+        <div class="header-inner">
+            <a class="shelflife-logo shelflife-logo--inverse" href="index.html" aria-label="ShelfLife home">
+    <svg class="logo-mark" viewBox="0 0 144 144" aria-hidden="true" focusable="false">
+        <path d="M52 12 A62 62 0 1 1 18 45" fill="none" stroke="var(--amber)" stroke-width="10"/>
+        <path d="M25 25 4 43 29 52Z" fill="var(--amber)"/>
+        <g fill="var(--logo-ink)">
+            <rect x="46" y="46" width="15" height="46" rx="4"/>
+            <rect x="66" y="36" width="15" height="56" rx="4"/>
+            <rect x="39" y="96" width="69" height="9" rx="4.5"/>
+        </g>
+        <rect x="85" y="53" width="15" height="39" rx="4" fill="var(--slate)"/>
+    </svg>
+    <span>
+        <span class="logo-name">Shelf<span class="logo-accent">Life</span></span>
+        <span class="logo-tagline">Records lifecycle</span>
+    </span>
+</a>
+
+            
+            
+    
+    <nav class="primary-nav primary-nav--workspace" aria-label="Document navigation">
+        <a href="index.html">About</a>
+        <a href="overview.html">Overview</a>
+        <a href="documents.html">Documents</a>
+        <a href="review.html" aria-current="true">Due for review</a>
+        
+    </nav>
+    
+
+        </div>
+    </header>
+    <main id="main" class="work-area">
+        
+<section class="work-panel receipt-panel" aria-labelledby="classification-title">
+    <p class="section-label">Document details</p>
+    <h1 id="classification-title">Review classification</h1>
+    <p class="intro-copy">Choose a category. When it has a retention rule, ShelfLife uses the upload date to calculate when to review the file.</p>
+    <div class="document-receipt classification-receipt">
+        <span class="receipt-type" aria-hidden="true">PDF</span>
+        <div>
+            <p class="receipt-filename">Co-op Placement Agreement.pdf</p>
+            <p class="receipt-context">18.0 KB</p>
+            <p class="receipt-context">Saved review date: 8 December 2026</p>
+        </div>
+    </div>
+    <div class="classification-form">
+        
+        <div><label for="id_category">Category:</label>
+
+
+
+<select name="category" required id="id_category">
+  <option value="">Choose a category</option>
+
+  <option value="coursework">Coursework</option>
+
+  <option value="employment" selected>Employment</option>
+
+  <option value="financial">Financial</option>
+
+  <option value="personal">Personal</option>
+
+  <option value="other">Other</option>
+
+</select></div>
+        <p class="receipt-context" id="rule-preview" role="status">Choose a category to see its retention rule.</p>
+        <div><label for="id_review_date">Custom review date:</label>
+
+<div class="helptext" id="id_review_date_helptext">Leave blank to use the category rule. Enter a date to choose your own.</div>
+
+<input type="date" name="review_date" aria-describedby="id_review_date_helptext" id="id_review_date"></div>
+        <div class="library-actions">
+            
+                <p class="receipt-context">Try a category or date to preview the retention rule.</p>
+            
+            <a class="work-link" href="documents.html">Back to Documents</a>
+        </div>
+    </div>
+</section>
+<script id="retention-rule-data" type="application/json">{"coursework": {"months": 12, "date": "6 December 2027"}, "employment": {"months": 24, "date": "6 December 2028"}}</script>
+<script src="static/documents/retention-preview.js" defer></script>
+
+    </main>
+    
+</body>
+</html>

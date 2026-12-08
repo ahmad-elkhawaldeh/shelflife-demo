@@ -1,0 +1,126 @@
+/* The pages and the logo share the same ShelfLife colors. */
+:root {
+    --navy: #1b2a41;
+    --amber: #d98c3f;
+    --rust: #b4472f;
+    --slate: #8e98a6;
+    --grey: #5a6676;
+    --mist: #f4f6f8;
+    --white: #ffffff;
+    --border: color-mix(in srgb, var(--slate) 32%, var(--mist));
+}
+
+.shelflife-logo {
+    --logo-ink: var(--navy);
+    --logo-tagline: var(--grey);
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: .65rem;
+    color: var(--logo-ink);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.shelflife-logo--inverse {
+    --logo-ink: var(--white);
+    --logo-tagline: var(--mist);
+}
+
+.logo-mark {
+    flex: none;
+    width: 2.85rem;
+    height: 2.85rem;
+}
+
+.logo-name {
+    display: block;
+    font: bold 1.8rem/1 Georgia, 'Times New Roman', serif;
+}
+
+.logo-accent { color: var(--amber); }
+
+.logo-tagline {
+    display: block;
+    margin-top: .3rem;
+    color: var(--logo-tagline);
+    font: .625rem/1 Arial, Helvetica, sans-serif;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.site-header { background: var(--navy); color: var(--white); }
+.site-header :focus-visible { outline: .18rem solid var(--amber); outline-offset: .2rem; }
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .55rem 2rem;
+    min-height: 4.85rem;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding: .75rem clamp(1rem, 4vw, 2.5rem);
+}
+.primary-nav { display: flex; flex: 1; flex-wrap: wrap; align-items: center; gap: .3rem .25rem; }
+.primary-nav--local { flex: none; margin-left: auto; gap: .3rem clamp(.75rem, 3vw, 2rem); }
+.site-header--workspace .header-inner { max-width: 70rem; }
+.primary-nav--workspace { justify-content: flex-end; }
+.primary-nav--workspace .sign-out { margin-left: .45rem; }
+.primary-nav a {
+    padding: .5rem .65rem;
+    border-radius: .28rem;
+    box-shadow: inset 0 -.14rem transparent;
+    color: var(--mist);
+    font-size: .9rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+.primary-nav a:is(:hover, :focus-visible, [aria-current]) {
+    background: color-mix(in srgb, var(--slate) 25%, var(--navy));
+    box-shadow: inset 0 -.14rem var(--amber);
+    color: var(--white);
+}
+.sign-out { margin: 0 0 0 auto; }
+.sign-out button {
+    padding: .4rem .7rem;
+    border: 1px solid var(--slate);
+    border-radius: .35rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: .875rem;
+    cursor: pointer;
+}
+.sign-out button:hover { background: color-mix(in srgb, var(--slate) 25%, var(--navy)); }
+
+@media (prefers-reduced-motion: no-preference) {
+    .primary-nav a { transition: background-color .2s ease, box-shadow .2s ease, color .2s ease; }
+    :is(.about-button, .button, .work-button, .delete-link, .sign-out button) {
+        transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, translate .18s ease;
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    :is(.about-button, .button, .work-button, .delete-link, .sign-out button):hover:not(:disabled) {
+        translate: 0 -2px;
+        box-shadow: 0 .26rem .65rem color-mix(in srgb, var(--navy) 18%, transparent);
+    }
+    :is(.about-button, .button, .work-button, .delete-link, .sign-out button):active { translate: none; }
+}
+
+@media (max-width: 780px) {
+    .header-inner { column-gap: 1rem; }
+    .primary-nav:not(.primary-nav--local, .primary-nav--workspace) { flex-basis: 100%; }
+    .primary-nav a { padding-inline: .5rem; }
+}
+
+@media (max-width: 650px) {
+    .primary-nav--local, .primary-nav--workspace { flex-basis: 100%; justify-content: flex-start; margin-left: 0; }
+}
+
+@media (max-width: 600px) {
+    .shelflife-logo { gap: .45rem; }
+    .logo-mark { width: 2.3rem; height: 2.3rem; }
+    .logo-name { font-size: 1.5rem; }
+    .logo-tagline { font-size: .55rem; letter-spacing: .12em; }
+}

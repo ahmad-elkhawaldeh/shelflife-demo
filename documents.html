@@ -1,0 +1,297 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="ShelfLife — document retention and lifecycle management.">
+    <title>Documents | ShelfLife</title>
+    <link rel="stylesheet" href="static/dashboard/css/brand.css?v=page-navigation">
+    
+    
+    <link rel="stylesheet" href="static/documents/upload.css?v=shared-header">
+    <link rel="stylesheet" href="static/documents/document-actions.css?v=page-actions">
+
+    <link rel="stylesheet" href="static/documents/library.css?v=page-actions">
+
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header site-header--workspace">
+        <div class="header-inner">
+            <a class="shelflife-logo shelflife-logo--inverse" href="index.html" aria-label="ShelfLife home">
+    <svg class="logo-mark" viewBox="0 0 144 144" aria-hidden="true" focusable="false">
+        <path d="M52 12 A62 62 0 1 1 18 45" fill="none" stroke="var(--amber)" stroke-width="10"/>
+        <path d="M25 25 4 43 29 52Z" fill="var(--amber)"/>
+        <g fill="var(--logo-ink)">
+            <rect x="46" y="46" width="15" height="46" rx="4"/>
+            <rect x="66" y="36" width="15" height="56" rx="4"/>
+            <rect x="39" y="96" width="69" height="9" rx="4.5"/>
+        </g>
+        <rect x="85" y="53" width="15" height="39" rx="4" fill="var(--slate)"/>
+    </svg>
+    <span>
+        <span class="logo-name">Shelf<span class="logo-accent">Life</span></span>
+        <span class="logo-tagline">Records lifecycle</span>
+    </span>
+</a>
+
+            
+            
+    
+    <nav class="primary-nav primary-nav--workspace" aria-label="Document navigation">
+        <a href="index.html">About</a>
+        <a href="overview.html">Overview</a>
+        <a href="documents.html" aria-current="page">Documents</a>
+        <a href="review.html">Due for review</a>
+        
+    </nav>
+    
+
+        </div>
+    </header>
+    <main id="main" class="work-area library-workspace">
+        
+<header class="library-masthead">
+    <div>
+        <p class="section-label">Document library</p>
+        <h1>Your documents</h1>
+        <p class="library-description">Explore the files in this sample workspace.</p>
+    </div>
+    
+        <a class="work-button library-upload" href="upload.html"><span aria-hidden="true">+</span> Upload document</a>
+    
+</header>
+
+
+
+<section class="library-surface" aria-labelledby="library-title">
+    
+        <header class="library-toolbar">
+            <div>
+                <h2 id="library-title">Saved files</h2>
+                <p>6 documents · Newest first</p>
+            </div>
+            <form class="library-search" role="search" method="get">
+                <label class="library-sr-only" for="document-search">Search by file name</label>
+                <input id="document-search" name="q" type="search" value="" maxlength="255" placeholder="Search by file name">
+                <button class="work-button secondary-button" type="submit">Search</button>
+                
+            </form>
+        </header>
+    
+
+    
+        <table class="library-table" aria-labelledby="library-title">
+            <thead><tr>
+                <th scope="col">File name</th>
+                <th scope="col" class="library-column-date">Uploaded</th>
+                <th scope="col" class="library-column-size">Size</th>
+                <th scope="col"><span class="library-sr-only">Actions</span></th>
+            </tr></thead>
+            <tbody>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Project handout.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 8 Dec 2026</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-08T01:19:32.740377-05:00">8 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-1.html" aria-label="Review classification for Project handout.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-1.html" aria-label="Delete Project handout.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Studio assignment.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 7 Dec 2026</span>
+                                    
+                                        <span class="library-classification">Coursework · Review 4 Dec 2026</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-07T01:19:32.740377-05:00">7 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-2.html" aria-label="Review classification for Studio assignment.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-2.html" aria-label="Delete Studio assignment.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Co-op Placement Agreement.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 6 Dec 2026</span>
+                                    
+                                        <span class="library-classification">Employment · Review 8 Dec 2026</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-06T01:19:32.740377-05:00">6 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-3.html" aria-label="Review classification for Co-op Placement Agreement.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-3.html" aria-label="Delete Co-op Placement Agreement.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Workshop notes.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 5 Dec 2026</span>
+                                    
+                                        <span class="library-classification">Coursework · Review 24 Dec 2026</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-05T01:19:32.740377-05:00">5 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-4.html" aria-label="Review classification for Workshop notes.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-4.html" aria-label="Delete Workshop notes.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Course outline.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 4 Dec 2026</span>
+                                    
+                                        <span class="library-classification">Coursework · Review 29 Jan 2027</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-04T01:19:32.740377-05:00">4 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-5.html" aria-label="Review classification for Course outline.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-5.html" aria-label="Delete Course outline.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+                    <tr>
+                        <th scope="row">
+                            <div class="library-file">
+                                <span class="library-file-badge library-file-badge--pdf" aria-hidden="true">
+                                    PDF
+                                </span>
+                                <div>
+                                    <span class="library-filename">Reference copy.pdf</span>
+                                    <span class="library-file-meta">18.0 KB · 3 Dec 2026</span>
+                                    
+                                        <span class="library-classification">Other · Review 21 Jun 2027</span>
+                                    
+                                    
+                                </div>
+                            </div>
+                        </th>
+                        <td class="library-column-date"><time datetime="2026-12-03T01:19:32.740377-05:00">3 Dec 2026</time></td>
+                        <td class="library-column-size">18.0 KB</td>
+                        <td class="library-action-cell">
+                            <div class="library-row-actions">
+                                
+                                    <a class="work-button secondary-button library-review" href="classification-6.html" aria-label="Review classification for Reference copy.pdf">Review</a>
+                                    
+                                
+                                <a class="delete-link" href="delete-6.html" aria-label="Delete Reference copy.pdf">
+                                    <span class="trash-icon" aria-hidden="true"></span>
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                
+            </tbody>
+        </table>
+        
+    
+</section>
+
+    <p class="library-local-note">Sample records for the ShelfLife demo.</p>
+
+
+    </main>
+    
+    <script src="static/demo-search.js" defer></script>
+</body>
+</html>
