@@ -1,12 +1,11 @@
 const search = document.querySelector('.library-search');
 const query = search.querySelector('input[type="search"]');
-const fileRows = Array.from(document.querySelectorAll('.library-table tbody tr'));
 const count = document.querySelector('.library-toolbar p');
 
 function filterDocuments() {
     const needle = query.value.trim().toLowerCase();
     let matches = 0;
-    for (const row of fileRows) {
+    for (const row of document.querySelectorAll('.library-table tbody tr')) {
         const filename = row.querySelector('.library-filename').textContent.toLowerCase();
         row.hidden = !filename.includes(needle);
         if (!row.hidden) matches += 1;
@@ -18,6 +17,7 @@ function filterDocuments() {
 
 count.setAttribute('role', 'status');
 query.addEventListener('input', filterDocuments);
+document.addEventListener('shelflife:browser-documents', filterDocuments);
 search.addEventListener('submit', event => {
     event.preventDefault();
     filterDocuments();

@@ -53,31 +53,44 @@
     <section class="work-panel" aria-labelledby="upload-title">
         <h1 id="upload-title">Upload a document</h1>
         
-            <p class="intro-copy">Follow the upload steps with a sample PDF.</p>
-            <div class="upload-form">
-                <div class="file-field">
-                    <div class="file-field-heading">
-                        <span class="file-symbol" aria-hidden="true"></span>
-                        <strong>Project handout.pdf</strong>
-                        <p>Sample PDF</p>
-                    </div>
+        <p class="intro-copy">Add a PDF or Word document to this browser’s ShelfLife library.</p>
+        <form class="upload-form" method="dialog" data-upload-form>
+            <div class="file-field" data-drop-zone>
+                <div class="file-field-heading">
+                    <span class="file-symbol" aria-hidden="true"></span>
+                    <label for="browser-file">
+                        <span class="choose-label">Choose a document</span>
+                        <span class="drop-label">Drop your document here</span>
+                    </label>
+                    <p id="file-formats">PDF or Word (.docx) · Up to 10 MB</p>
                 </div>
-                <div class="upload-actions">
-                    <a class="work-button" href="upload-complete.html">Use sample document</a>
-                    <p>Next, review the file’s classification.</p>
-                </div>
+                <label class="browse-label" for="browser-file" aria-hidden="true">Browse files</label>
+                <input id="browser-file" type="file" accept=".pdf,.docx" data-max-bytes="10485760"
+                       aria-describedby="file-formats file-feedback" required>
             </div>
+            <p class="file-feedback" id="file-feedback" role="status"></p>
+            <div class="selected-file" data-file-preview hidden>
+                <span class="file-type" data-file-type aria-hidden="true"></span>
+                <div class="selected-details"><strong data-file-name></strong><span data-file-size></span></div>
+                <button type="button" class="remove-file" data-remove-file>Remove</button>
+            </div>
+            <div class="upload-actions">
+                <button class="work-button upload-submit" type="submit" disabled>Upload document</button>
+                <a class="work-link" href="upload-complete.html">Use sample document</a>
+            </div>
+        </form>
         
     </section>
     <aside class="privacy-panel" aria-labelledby="privacy-title">
         <span class="privacy-lock" aria-hidden="true"></span>
         
-            <h2 id="privacy-title">Sample workspace</h2>
-            <p>The online demo uses preloaded records. You can browse the library and see how review dates are assigned.</p>
+            <h2 id="privacy-title">Saved on this device</h2>
+            <p>Your file stays in this browser. Open Documents or Overview here to find it after uploading.</p>
         
     </aside>
 </div>
 <script src="static/documents/upload.js" defer></script>
+<script type="module" src="static/browser-files.js"></script>
 
     </main>
     
